@@ -553,12 +553,6 @@
         <mxCell id="127" value="Qwen3 组合问答" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontSize=23;fontColor=#263342;fontStyle=1;spacing=0;" parent="1" vertex="1">
           <mxGeometry x="1355" y="675.9" width="230" height="32.199999999999996" as="geometry" />
         </mxCell>
-        <mxCell id="128" value="灰色：冻结前端" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontSize=21;fontColor=#586877;fontStyle=0;spacing=0;" parent="1" vertex="1">
-          <mxGeometry x="28" y="677.3" width="147" height="29.4" as="geometry" />
-        </mxCell>
-        <mxCell id="129" value="同名符号表示同一特征或中间变量。" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Noto Sans CJK SC;fontSize=21;fontColor=#586877;fontStyle=0;spacing=0;" parent="1" vertex="1">
-          <mxGeometry x="352" y="677.3" width="336" height="29.4" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
